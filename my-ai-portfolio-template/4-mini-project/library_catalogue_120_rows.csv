@@ -1,0 +1,121 @@
+book_id,title,author,subject,level,copies_available,shelf
+BK001,Database System Concepts,"Abraham Silberschatz, Henry F. Korth, S. Sudarshan",DBMS,Intermediate,1,A-01
+BK002,Fundamentals of Database Systems,"Ramez Elmasri, Shamkant B. Navathe",DBMS,Beginner,2,A-02
+BK003,Database Management Systems,"Raghu Ramakrishnan, Johannes Gehrke",DBMS,Intermediate,4,A-03
+BK004,An Introduction to Database Systems,C. J. Date,DBMS,Beginner,5,A-04
+BK005,"SQL in 10 Minutes, Sams Teach Yourself",Ben Forta,DBMS,Beginner,0,A-05
+BK006,Learning SQL,Alan Beaulieu,DBMS,Beginner,2,A-06
+BK007,SQL: The Complete Reference,"James R. Groff, Paul N. Weinberg, Andrew J. Oppel",DBMS,Intermediate,3,A-07
+BK008,Database Design for Mere Mortals,Michael J. Hernandez,DBMS,Beginner,4,A-08
+BK009,NoSQL Distilled,"Pramod J. Sadalage, Martin Fowler",DBMS,Advanced,0,A-09
+BK010,Designing Data-Intensive Applications,Martin Kleppmann,DBMS,Advanced,1,A-10
+BK011,Computer Networking: A Top-Down Approach,"James F. Kurose, Keith W. Ross",Computer Networks,Intermediate,2,A-11
+BK012,Computer Networks,"Andrew S. Tanenbaum, David J. Wetherall",Computer Networks,Intermediate,4,A-12
+BK013,Data Communications and Networking,Behrouz A. Forouzan,Computer Networks,Beginner,5,A-13
+BK014,Networking All-in-One For Dummies,Doug Lowe,Computer Networks,Beginner,0,A-14
+BK015,"TCP/IP Illustrated, Volume 1",W. Richard Stevens,Computer Networks,Advanced,2,A-15
+BK016,Network Security Essentials,William Stallings,Computer Networks,Intermediate,3,A-16
+BK017,Computer Networks: A Systems Approach,"Larry Peterson, Bruce Davie",Computer Networks,Advanced,4,A-17
+BK018,The TCP/IP Guide,Charles M. Kozierok,Computer Networks,Intermediate,0,A-18
+BK019,Practical Packet Analysis,Chris Sanders,Computer Networks,Intermediate,1,A-19
+BK020,Network Warrior,Gary A. Donahue,Computer Networks,Advanced,2,A-20
+BK021,Operating System Concepts,"Abraham Silberschatz, Peter B. Galvin, Greg Gagne",Operating Systems,Intermediate,4,B-01
+BK022,Modern Operating Systems,"Andrew S. Tanenbaum, Herbert Bos",Operating Systems,Advanced,5,B-02
+BK023,Operating Systems: Three Easy Pieces,"Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau",Operating Systems,Beginner,0,B-03
+BK024,Operating Systems: Internals and Design Principles,William Stallings,Operating Systems,Intermediate,2,B-04
+BK025,The Linux Programming Interface,Michael Kerrisk,Operating Systems,Advanced,3,B-05
+BK026,Linux Pocket Guide,Daniel J. Barrett,Operating Systems,Beginner,4,B-06
+BK027,How Linux Works,Brian Ward,Operating Systems,Intermediate,0,B-07
+BK028,UNIX and Linux System Administration Handbook,"Evi Nemeth, Garth Snyder, Trent R. Hein, Ben Whaley, Dan Mackin",Operating Systems,Advanced,1,B-08
+BK029,"Windows Internals, Part 1","Mark E. Russinovich, David A. Solomon, Alex Ionescu",Operating Systems,Advanced,2,B-09
+BK030,The Design of the UNIX Operating System,Maurice J. Bach,Operating Systems,Advanced,4,B-10
+BK031,Let Us C,Yashavant Kanetkar,Programming,Beginner,5,B-11
+BK032,The C Programming Language,"Brian W. Kernighan, Dennis M. Ritchie",Programming,Intermediate,0,B-12
+BK033,Programming in C,Stephen G. Kochan,Programming,Beginner,2,B-13
+BK034,C Programming: A Modern Approach,K. N. King,Programming,Intermediate,3,B-14
+BK035,The C++ Programming Language,Bjarne Stroustrup,Programming,Advanced,4,B-15
+BK036,A Tour of C++,Bjarne Stroustrup,Programming,Intermediate,0,B-16
+BK037,Effective C++,Scott Meyers,Programming,Advanced,1,B-17
+BK038,The Java Programming Language,"Ken Arnold, James Gosling, David Holmes",Programming,Intermediate,2,B-18
+BK039,Head First Java,"Kathy Sierra, Bert Bates",Programming,Beginner,4,B-19
+BK040,Effective Java,Joshua Bloch,Programming,Advanced,5,B-20
+BK041,Python Crash Course,Eric Matthes,Programming,Beginner,0,C-01
+BK042,Automate the Boring Stuff with Python,Al Sweigart,Programming,Beginner,2,C-02
+BK043,Learning Python,Mark Lutz,Programming,Intermediate,3,C-03
+BK044,Fluent Python,Luciano Ramalho,Programming,Advanced,4,C-04
+BK045,Eloquent JavaScript,Marijn Haverbeke,Programming,Intermediate,0,C-05
+BK046,JavaScript: The Good Parts,Douglas Crockford,Programming,Advanced,1,C-06
+BK047,Clean Code,Robert C. Martin,Software Engineering,Intermediate,2,C-07
+BK048,The Pragmatic Programmer,"David Thomas, Andrew Hunt",Software Engineering,Intermediate,4,C-08
+BK049,Design Patterns,"Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",Software Engineering,Advanced,5,C-09
+BK050,Refactoring,Martin Fowler,Software Engineering,Advanced,0,C-10
+BK051,Software Engineering,Ian Sommerville,Software Engineering,Intermediate,2,C-11
+BK052,Software Engineering: A Practitioner's Approach,"Roger S. Pressman, Bruce R. Maxim",Software Engineering,Beginner,3,C-12
+BK053,Code Complete,Steve McConnell,Software Engineering,Advanced,4,C-13
+BK054,The Mythical Man-Month,Frederick P. Brooks Jr.,Software Engineering,Intermediate,0,C-14
+BK055,Introduction to Algorithms,"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",Algorithms,Advanced,1,C-15
+BK056,Grokking Algorithms,Aditya Y. Bhargava,Algorithms,Beginner,2,C-16
+BK057,Algorithms,"Robert Sedgewick, Kevin Wayne",Algorithms,Intermediate,4,C-17
+BK058,The Algorithm Design Manual,Steven S. Skiena,Algorithms,Advanced,5,C-18
+BK059,Data Structures and Algorithms in Java,Robert Lafore,Algorithms,Intermediate,0,C-19
+BK060,Data Structures Using C,Reema Thareja,Algorithms,Beginner,2,C-20
+BK061,Discrete Mathematics and Its Applications,Kenneth H. Rosen,Mathematics,Intermediate,3,D-01
+BK062,How to Prove It,Daniel J. Velleman,Mathematics,Intermediate,4,D-02
+BK063,Linear Algebra and Its Applications,David C. Lay,Mathematics,Intermediate,0,D-03
+BK064,Calculus,James Stewart,Mathematics,Beginner,1,D-04
+BK065,Artificial Intelligence: A Modern Approach,"Stuart Russell, Peter Norvig",Artificial Intelligence,Advanced,2,D-05
+BK066,Deep Learning,"Ian Goodfellow, Yoshua Bengio, Aaron Courville",Artificial Intelligence,Advanced,4,D-06
+BK067,"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",Aurélien Géron,Artificial Intelligence,Intermediate,5,D-07
+BK068,Pattern Recognition and Machine Learning,Christopher M. Bishop,Artificial Intelligence,Advanced,0,D-08
+BK069,Machine Learning for Beginners,U. D. Acharya,Artificial Intelligence,Beginner,2,D-09
+BK070,The Hundred-Page Machine Learning Book,Andriy Burkov,Artificial Intelligence,Beginner,3,D-10
+BK071,Python Machine Learning,"Sebastian Raschka, Vahid Mirjalili",Artificial Intelligence,Intermediate,4,D-11
+BK072,Data Science from Scratch,Joel Grus,Data Science,Beginner,0,D-12
+BK073,R for Data Science,"Hadley Wickham, Garrett Grolemund",Data Science,Intermediate,1,D-13
+BK074,Practical Statistics for Data Scientists,"Peter Bruce, Andrew Bruce, Peter Gedeck",Data Science,Intermediate,2,D-14
+BK075,Storytelling with Data,Cole Nussbaumer Knaflic,Data Science,Beginner,4,D-15
+BK076,The Data Warehouse Toolkit,"Ralph Kimball, Margy Ross",Data Science,Advanced,5,D-16
+BK077,"Big Data: A Revolution That Will Transform How We Live, Work, and Think","Viktor Mayer-Schönberger, Kenneth Cukier",Data Science,Beginner,0,D-17
+BK078,Computer Organization and Design,"David A. Patterson, John L. Hennessy",Computer Architecture,Intermediate,2,D-18
+BK079,Computer Architecture: A Quantitative Approach,"John L. Hennessy, David A. Patterson",Computer Architecture,Advanced,3,D-19
+BK080,Structured Computer Organization,"Andrew S. Tanenbaum, Todd Austin",Computer Architecture,Intermediate,4,D-20
+BK081,Digital Design,"M. Morris Mano, Michael D. Ciletti",Electronics,Beginner,0,E-01
+BK082,Fundamentals of Electric Circuits,"Charles K. Alexander, Matthew N. O. Sadiku",Electronics,Intermediate,1,E-02
+BK083,Microelectronic Circuits,"Adel S. Sedra, Kenneth C. Smith",Electronics,Advanced,2,E-03
+BK084,The Web Application Hacker's Handbook,"Dafydd Stuttard, Marcus Pinto",Cybersecurity,Advanced,4,E-04
+BK085,Hacking: The Art of Exploitation,Jon Erickson,Cybersecurity,Advanced,5,E-05
+BK086,Security Engineering,Ross Anderson,Cybersecurity,Advanced,0,E-06
+BK087,The Practice of Network Security Monitoring,Richard Bejtlich,Cybersecurity,Intermediate,2,E-07
+BK088,Cybersecurity Essentials,"Charles J. Brooks, Christopher Grow, Philip A. Craig, Donald Short",Cybersecurity,Beginner,3,E-08
+BK089,Cryptography and Network Security,William Stallings,Cybersecurity,Intermediate,4,E-09
+BK090,The Art of Deception,"Kevin D. Mitnick, William L. Simon",Cybersecurity,Beginner,0,E-10
+BK091,Introduction to Information Retrieval,"Christopher D. Manning, Prabhakar Raghavan, Hinrich Schütze",Information Retrieval,Advanced,1,E-11
+BK092,Information Retrieval: Implementing and Evaluating Search Engines,"Stefan Büttcher, Charles L. A. Clarke, Gordon V. Cormack",Information Retrieval,Advanced,2,E-12
+BK093,Search Engines: Information Retrieval in Practice,"Bruce Croft, Donald Metzler, Trevor Strohman",Information Retrieval,Intermediate,4,E-13
+BK094,Don't Make Me Think,Steve Krug,Web Design,Beginner,5,E-14
+BK095,Learning Web Design,Jennifer Niederst Robbins,Web Design,Beginner,0,E-15
+BK096,HTML and CSS: Design and Build Websites,Jon Duckett,Web Design,Beginner,2,E-16
+BK097,JavaScript and JQuery,Jon Duckett,Web Design,Beginner,3,E-17
+BK098,The Elements of User Experience,Jesse James Garrett,Web Design,Intermediate,4,E-18
+BK099,About Face: The Essentials of Interaction Design,"Alan Cooper, Robert Reimann, David Cronin, Christopher Noessel",Web Design,Advanced,0,E-19
+BK100,The Innovators,Walter Isaacson,Computer Science,Beginner,1,E-20
+GEN001,DBMS Study Guide - Volume 101,"Abraham Silberschatz, Henry F. Korth, S. Sudarshan",DBMS,Beginner,2,GEN-01
+GEN002,Computer Networks Study Guide - Volume 102,"Ramez Elmasri, Shamkant B. Navathe",Computer Networks,Intermediate,4,GEN-01
+GEN003,Operating Systems Study Guide - Volume 103,"Raghu Ramakrishnan, Johannes Gehrke",Operating Systems,Advanced,1,GEN-01
+GEN004,Programming Study Guide - Volume 104,C. J. Date,Programming,Beginner,3,GEN-01
+GEN005,Software Engineering Study Guide - Volume 105,Ben Forta,Software Engineering,Intermediate,0,GEN-01
+GEN006,Algorithms Study Guide - Volume 106,Alan Beaulieu,Algorithms,Advanced,2,GEN-01
+GEN007,Mathematics Study Guide - Volume 107,"James R. Groff, Paul N. Weinberg, Andrew J. Oppel",Mathematics,Beginner,4,GEN-01
+GEN008,Artificial Intelligence Study Guide - Volume 108,Michael J. Hernandez,Artificial Intelligence,Intermediate,1,GEN-01
+GEN009,Data Science Study Guide - Volume 109,"Pramod J. Sadalage, Martin Fowler",Data Science,Advanced,3,GEN-01
+GEN010,Computer Architecture Study Guide - Volume 110,Martin Kleppmann,Computer Architecture,Beginner,0,GEN-01
+GEN011,Electronics Study Guide - Volume 111,"James F. Kurose, Keith W. Ross",Electronics,Intermediate,2,GEN-02
+GEN012,Cybersecurity Study Guide - Volume 112,"Andrew S. Tanenbaum, David J. Wetherall",Cybersecurity,Advanced,4,GEN-02
+GEN013,Information Retrieval Study Guide - Volume 113,Behrouz A. Forouzan,Information Retrieval,Beginner,1,GEN-02
+GEN014,Web Design Study Guide - Volume 114,Doug Lowe,Web Design,Intermediate,3,GEN-02
+GEN015,Computer Science Study Guide - Volume 115,W. Richard Stevens,Computer Science,Advanced,0,GEN-02
+GEN016,DBMS Study Guide - Volume 116,William Stallings,DBMS,Beginner,2,GEN-02
+GEN017,Computer Networks Study Guide - Volume 117,"Larry Peterson, Bruce Davie",Computer Networks,Intermediate,4,GEN-02
+GEN018,Operating Systems Study Guide - Volume 118,Charles M. Kozierok,Operating Systems,Advanced,1,GEN-02
+GEN019,Programming Study Guide - Volume 119,Chris Sanders,Programming,Beginner,3,GEN-02
+GEN020,Software Engineering Study Guide - Volume 120,Gary A. Donahue,Software Engineering,Intermediate,0,GEN-02
