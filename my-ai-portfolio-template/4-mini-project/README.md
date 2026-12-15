@@ -161,7 +161,7 @@ The application will open in your browser.
 ## 🔗 Project Links
 
 - **Live Demo:** https://library-catalogue-search-assistant.streamlit.app/
-- **GitHub Repository:** https://github.com/chalikiransai-max/my-ai-portfolio
+- **GitHub Repository:** [https://github.com/chalikiransai-max/my-ai-portfolio](https://github.com/chalikiransai-max/my-ai-portfolio/tree/main/my-ai-portfolio-template/4-mini-project)
 
 ---
 
